@@ -127,7 +127,7 @@ header {
 
 .hero-description {
     max-width: 570px;
-    color: #626A73;
+    color: #e4e6e9;
     margin-bottom: 30px;
 }
 
@@ -145,13 +145,13 @@ header {
     font-size: 14px;
     font-weight: 600;
     cursor: pointer;
-    border: 1px solid var(--navy);
     transition: 0.2s;
 }
 
 .primary-btn {
     background: var(--navy);
     color: var(--white);
+    border: 1px solid var(--navy);
 }
 
 .primary-btn:hover {
@@ -159,12 +159,14 @@ header {
 }
 
 .secondary-btn {
-    color: var(--navy);
+    color: var(--white);
     background: transparent;
+    border: 1px solid var(--white);
 }
 
 .secondary-btn:hover {
     background: var(--white);
+    color: var(--navy);
 }
 
 
@@ -264,6 +266,11 @@ header {
     padding: 8px 14px;
     border-radius: 3px;
     font-size: 13px;
+}
+
+.skills span:hover {
+    background: var(--navy);
+    color: var(--white);
 }
 
 
@@ -445,6 +452,8 @@ footer {
 }
 
 .fa-arrow-right {color: var(--navy)}
+.fa-location {color: var(--navy)}
+.fa-envelope {color: var(--navy)}
 
 /*Tablet*/
 
